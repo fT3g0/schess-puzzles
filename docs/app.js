@@ -164,7 +164,6 @@ function bindControls() {
   controls.clearSession.addEventListener("click", clearSessionProgress);  controls.contactToggle.addEventListener("click", openContactDialog);
   controls.contactClose.addEventListener("click", closeContactDialog);
   controls.contactCancel.addEventListener("click", closeContactDialog);
-  controls.contactForm.addEventListener("submit", submitContactForm);
   controls.imprintToggle.addEventListener("click", openImprintDialog);
   controls.imprintClose.addEventListener("click", closeImprintDialog);
   controls.imprintDone.addEventListener("click", closeImprintDialog);
@@ -1434,11 +1433,9 @@ function clearMoveChoices() {
 }
 
 function openContactDialog() {
-  controls.contactForm.reset();
-  setContactStatus("", "");
   controls.contactDialog.classList.remove("hidden");
   document.body.style.overflow = "hidden";
-  controls.contactName.focus();
+  controls.contactClose.focus();
 }
 
 function closeContactDialog() {

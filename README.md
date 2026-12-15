@@ -1,5 +1,7 @@
 # S-Chess Puzzle Generator
 
+Play free Seirawan chess (S-Chess) tactics and puzzles at [S-Chess Puzzles](https://www.schesspuzzles.com/).
+
 Local-first tooling for generating and solving Seirawan chess / S-Chess tactics.
 
 ## Maintainer Command Cheat Sheet
